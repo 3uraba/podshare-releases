@@ -1,40 +1,38 @@
 # PodShare
 
-**Listen together, each in your own headphones.**
+Listen together, each in your own headphones.
 
-Share what's playing on your Android phone, live, with friends next to you or anywhere in the world. They listen in the PodShare app or straight from a browser link. No account, no ads.
+PodShare shares what's playing on your Android phone, live, with friends next to you or anywhere in the world. They can listen in the app or straight from a browser link, and nobody needs an account.
 
-**[Download the latest APK](https://github.com/3uraba/podshare-releases/releases/latest)** · [Website](https://podshare-iota.vercel.app)
+[Download the latest APK](https://github.com/3uraba/podshare-releases/releases/latest) or visit the [website](https://podshare-iota.vercel.app).
 
 This repository holds release builds only. The source code is private.
 
 ## What it does
 
-- Go live with whatever is playing on your phone; friends hear it about a second behind
-- Invite with a link or QR code; listeners need nothing installed
-- Private rooms with a 4-digit passcode
-- A live map of stations you can tune into
-- Reactions and short messages while you listen
-- Room covers, station colours, now playing and home-screen widgets
-- The microphone is never used; only audio from apps that allow capture
+- Go live with whatever is playing on your phone, and friends hear it about a second later
+- Invite people with a link or a QR code; listeners don't have to install anything
+- Lock a room with a 4-digit passcode
+- Find stations to tune into on a live map
+- Send reactions and short messages while you listen
+- Add a room cover, a station colour, the song that's playing and home-screen widgets
 
-Requires Android 10 or later.
+PodShare never uses the microphone. It only captures audio from apps that allow it. It needs Android 10 or later.
 
 ## How it's built
 
-- **Android app:** Kotlin and Jetpack Compose (Material 3 Expressive). Captures media audio with Android's MediaProjection and AudioPlaybackCapture APIs.
-- **Streaming:** audio is encoded with Opus and sent over WebRTC through LiveKit Cloud, with TURN relays so phones on different networks can connect.
-- **Server:** TypeScript on Vercel. Issues short-lived LiveKit tokens, runs rooms and passcodes (scrypt-hashed, rate limited) and stores room data in Upstash Redis.
-- **Web listener:** a browser page that joins the same rooms.
+The Android app is written in Kotlin with Jetpack Compose. It captures media audio through Android's MediaProjection and AudioPlaybackCapture APIs, encodes it with Opus and streams it over WebRTC through LiveKit Cloud, which relays the audio when phones are on different networks.
 
-Built with Claude as an AI coding assistant.
+A small TypeScript server on Vercel hands out short-lived LiveKit tokens and runs the rooms. Passcodes are stored as scrypt hashes with rate-limited guesses, and room data lives in Upstash Redis. A web page lets people join the same rooms from a browser.
+
+I built it with Claude as an AI coding assistant.
 
 ## Installing and updating
 
 1. Download `PodShare.apk` from the [latest release](https://github.com/3uraba/podshare-releases/releases/latest).
-2. Open it on your phone and allow installs from your browser if Android asks.
-3. To update, use **Settings → Check for updates** in the app. Android asks you to confirm each install.
+2. Open it on your phone. If Android asks, allow installs from your browser.
+3. To update later, open Settings in the app and tap Check for updates. Android asks you to confirm each install.
 
 ## Changelog
 
-See [CHANGELOG.md](CHANGELOG.md) for every release.
+[CHANGELOG.md](CHANGELOG.md) lists every release.
