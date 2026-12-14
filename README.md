@@ -25,8 +25,6 @@ The Android app is written in Kotlin with Jetpack Compose. It captures media aud
 
 A small TypeScript server on Vercel hands out short-lived LiveKit tokens and runs the rooms. Passcodes are stored as scrypt hashes with rate-limited guesses, and room data lives in Upstash Redis. A web page lets people join the same rooms from a browser.
 
-I built it with Claude as an AI coding assistant.
-
 ## Installing and updating
 
 1. Download `PodShare.apk` from the [latest release](https://github.com/3uraba/podshare-releases/releases/latest).
