@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Contact
+    url: https://podshare-iota.vercel.app/contact
+    about: Questions and anything that isn't a bug or a feature idea.
+  - name: Report a security problem
+    url: https://github.com/3uraba/podshare-releases/blob/main/SECURITY.md
+    about: Please report these privately, as SECURITY.md explains.
