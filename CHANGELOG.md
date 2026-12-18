@@ -2,6 +2,10 @@
 
 Every PodShare release, newest first. Download builds from the [releases page](https://github.com/3uraba/podshare-releases/releases).
 
+## 0.7.2
+
+Explore opens first and has its own icon. When nobody is on air, it says so under the map and gives you a Go live button. The live room has bigger buttons in two even rows, with Invite first. About now covers your privacy and links to the website.
+
 ## 0.7.1
 
 See who's hosting each station on Explore, plus the latest messages from every room. Invites read more naturally, and the app now asks you to update when a new version is out.
