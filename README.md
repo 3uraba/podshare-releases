@@ -10,12 +10,12 @@
 [![Android 10+](https://img.shields.io/badge/Android-10%2B-3ddc84?style=flat-square)](https://podshare-iota.vercel.app/download)
 [![Website](https://img.shields.io/badge/website-podshare--iota.vercel.app-111?style=flat-square)](https://podshare-iota.vercel.app)
 
-[**Download**](https://github.com/3uraba/podshare-releases/releases/latest) · [Features](#features) · [Install](#installing-and-updating) · [FAQ](#faq) · [How it works](#how-it-works) · [Changelog](CHANGELOG.md)
+[**Download**](https://github.com/3uraba/podshare-releases/releases/latest) · [Website](https://podshare-iota.vercel.app) · [Web player](https://podshare-iota.vercel.app/listen) · [Features](#features) · [Install](#installing-and-updating) · [FAQ](#faq) · [How it works](#how-it-works) · [Changelog](CHANGELOG.md)
 
-<img src="docs/screenshots/demo.gif" width="280" alt="Going live from the app, then a listener joining from a browser" />
+<a href="https://podshare-iota.vercel.app"><img src="docs/screenshots/landing.jpg" width="820" alt="The PodShare website: the headline, download buttons, and the app and web player side by side" /></a>
 
 <p>
-  <img src="docs/screenshots/live.webp" width="220" alt="Hosting a live station, with one listener connected" />
+  <img src="docs/screenshots/demo.gif" width="220" alt="Going live from the app, then a listener joining from a browser" />
   <img src="docs/screenshots/invite.webp" width="220" alt="Inviting a friend with a QR code" />
   <img src="docs/screenshots/explore.webp" width="220" alt="The Explore map of live stations and their listeners" />
 </p>
@@ -24,7 +24,9 @@
 
 ---
 
-PodShare shares whatever is playing on your Android phone, live, with friends next to you or anywhere in the world. They hear it about a second later, in the app or straight from a browser link, and nobody needs an account.
+You're on the bus with a friend and want them to hear what you're playing. Handing over one earbud means you both get half the song and all of the bus. With PodShare you go live with whatever's playing on your phone, and friends hear it in their own headphones a fraction of a second later. They tune in from a link or a QR code, in the app or straight from a browser, whether they're next to you or in another country.
+
+Free, no account, no ads. The microphone is never used.
 
 This repository holds the release builds. The source code is private.
 
@@ -37,22 +39,24 @@ This repository holds the release builds. The source code is private.
 </td>
 <td width="50%">
 
-### Go live in one tap
-Pick a room name, a station colour and an optional cover, then go live with whatever is playing on your phone: music, a podcast or a video.
+### Go live from any app
+Play music, a podcast or a video in any app that allows capture and tap **Go live**. Pick a room name, a cover and a station colour, and optionally show the song that's playing.
 
-Make the room private with a 4-digit passcode, and choose whether listeners see the song that's playing. You can hand the station over to a listener.
+Lock the room with a 4-digit passcode if you want it private. Locked rooms hide names on the map.
 
 </td>
 </tr>
 <tr>
 <td width="50%">
 
-### Invite anyone
-Share a link or a QR code. Friends with the app open it there, and everyone else listens in their browser, with nothing to install.
+### Nothing to install to listen
+An invite link or QR code opens the app, or the web player if they don't have it. The web player works in any modern browser, iPhone included, with reactions and short messages to the room.
+
+Links look like `podshare-iota.vercel.app/r/<room>` and always land on the room, never on the website's front page.
 
 </td>
 <td width="50%" align="center">
-<img src="docs/screenshots/web-listener.webp" width="360" alt="The PodShare web page playing a live station" />
+<img src="docs/screenshots/web-live.jpg" width="300" alt="The web player listening to a live station" />
 </td>
 </tr>
 <tr>
@@ -61,20 +65,22 @@ Share a link or a QR code. Friends with the app open it there, and everyone else
 </td>
 <td width="50%">
 
-### Talk while you listen
-Listeners can send reactions and short messages, and the host sees them in the live room.
+### Your room at a glance
+Listeners gather round you on the room map. Tap someone to hand them the station or remove them.
+
+Anyone in the room can send a reaction or a message of up to 80 characters.
 
 </td>
 </tr>
 <tr>
 <td width="50%">
 
-### Find stations
-Explore is a map of every live station and who is listening, which you can drag and zoom. Tap a station to tune in. Settings can take you off the map.
+### See who's live
+Explore is a map of every station and who's listening to it. Drag, pinch to zoom, and tap a station to tune in. The website shows the same map. Settings can take you off it.
 
 </td>
 <td width="50%" align="center">
-<img src="docs/screenshots/explore.webp" width="220" alt="The Explore map of live stations and their listeners" />
+<img src="docs/screenshots/explore.gif" width="300" alt="The Explore map filling in as stations and their listeners appear" />
 </td>
 </tr>
 </table>
@@ -85,7 +91,7 @@ Explore is a map of every live station and who is listening, which you can drag 
   <img src="docs/screenshots/widgets.webp" width="300" alt="The two home-screen widgets: your station, and the stations live now" />
 </p>
 
-**Your station** goes live in one tap and shows who is listening. **Live now** lists stations that are on air.
+**Your station** goes live in one tap and shows who is listening. **Live now** lists the top stations on air, without opening the app.
 
 ## Installing and updating
 
@@ -133,6 +139,15 @@ Android blocks some settings, such as notification access, for apps installed ou
 **My station is silent.**
 The app that's playing probably blocks capture. Many games and some video and streaming apps do, and PodShare can't get round that. To check an app, open Settings → Can this app be shared?
 
+**Which apps can I share?**
+Most music, podcast, video and game apps. Apps that block capture, protected (DRM) content, calls and notifications stay silent, as Android requires. PodShare tells you when the app you're playing blocks it.
+
+**Does it work on iPhone?**
+iPhone users can listen in the browser. Hosting a station is Android only for now.
+
+**How far behind is it?**
+Usually a few hundred milliseconds. Bluetooth headphones add their own delay on top, which no app can measure.
+
 **How do updates work?**
 When you open PodShare and a newer release is out, it asks you to update. You can also open Settings and tap Check for updates. PodShare downloads the release from this repository and hands it to Android, which asks you to confirm. Android only installs an update signed with the same key as the version you have.
 
@@ -153,10 +168,13 @@ flowchart LR
   S --- R[(Redis: rooms,<br/>passcode hashes)]
 ```
 
-- **Capture:** the Android app uses Android's audio playback capture, encodes the sound with Opus and streams it live over WebRTC.
-- **Delivery:** LiveKit relays the stream to every listener, so it works even when the phones are on different networks.
-- **Rooms:** a small server on Vercel hands out short-lived access tokens, so the streaming keys never leave the server. It keeps rooms, hand-offs and passcode hashes in Redis, and rate-limits requests.
-- **Tests:** automated tests cover the app's core logic and the server.
+- **Capture.** Android's playback capture records only what apps play. PodShare never opens the microphone.
+- **Respects the platform.** Android asks for consent every session, and there are no workarounds: apps that block capture, DRM content and calls stay silent. PodShare detects a blocking app and says so.
+- **Stream.** 48 kHz audio, Opus at 64 to 160 kbps over WebRTC. LiveKit Cloud relays it over Wi-Fi or mobile data, with automatic rejoin and a live latency estimate on each listener.
+- **Server.** A small TypeScript service on Vercel hands out 10-minute tokens (hosts may only publish, listeners may only subscribe) and keeps rooms, covers and the map in Upstash Redis. No LiveKit keys are in the app. Private-room passcodes are scrypt-hashed and rate limited.
+- **Website.** Plain HTML, CSS and JavaScript with a strict Content Security Policy and no third-party scripts.
+- **App.** Kotlin, Jetpack Compose and Material 3 Expressive.
+- **Tests.** Automated tests cover the app's core logic and the server, and run on every push.
 
 ## Support and security
 
