@@ -2,6 +2,10 @@
 
 Every PodShare release, newest first. Download builds from the [releases page](https://github.com/3uraba/podshare-releases/releases).
 
+## 0.7.3
+
+Reactions are now six stickers drawn for PodShare: Wicked, Cool, Perfect, Meh, Banger and Eyes. They're bigger and easier to tap, and they look the same on every phone and in the web player. People on older versions see a matching emoji instead.
+
 ## 0.7.2
 
 Explore opens first and has its own icon. When nobody is on air, it says so under the map and gives you a Go live button. The live room has bigger buttons in two even rows, with Invite first. About now covers your privacy and links to the website.
